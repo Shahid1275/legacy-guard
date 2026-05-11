@@ -34,7 +34,7 @@ export function BookingConfirmation() {
         {/* Eyebrow */}
         <div className="flex items-center gap-3 mb-6">
           <span className="block w-8 h-px bg-cadet/40" aria-hidden="true" />
-          <span className="label-eyebrow text-cadet/55">You're booked</span>
+          <span className="label-eyebrow text-cadet/80">You're booked</span>
         </div>
 
         {/* Heading */}
@@ -43,7 +43,7 @@ export function BookingConfirmation() {
         </h1>
 
         {/* Subtext — format-aware */}
-        <p className="font-sans text-cadet/60 text-[15px] leading-relaxed mb-10">
+        <p className="font-sans text-cadet/82 text-[15px] leading-relaxed mb-10">
           {isMeet
             ? "A Google Meet link will be sent to your email ahead of the call. Your adviser will review what you've shared beforehand — so there's no need to repeat yourself."
             : "You'll receive a confirmation by email shortly. Your adviser will review what you've shared before the call — so there's no need to repeat yourself."}
@@ -57,7 +57,7 @@ export function BookingConfirmation() {
             background: 'rgba(157,180,192,0.04)',
           }}
         >
-          <p className="label-eyebrow text-cadet/45 mb-6">What to expect</p>
+          <p className="label-eyebrow text-cadet/72 mb-6">What to expect</p>
 
           <div className="flex flex-col gap-6">
             {[
@@ -78,14 +78,14 @@ export function BookingConfirmation() {
               },
             ].map((item) => (
               <div key={item.step} className="flex items-start gap-4">
-                <span className="font-monument text-[11px] text-cadet/35 tracking-widest mt-0.5 min-w-[24px]">
+                <span className="font-monument text-[11px] text-cadet/65 tracking-widest mt-0.5 min-w-[24px]">
                   {item.step}
                 </span>
                 <div>
                   <p className="font-sans text-[14px] text-frosted/80 font-medium mb-1">
                     {item.title}
                   </p>
-                  <p className="font-sans text-[13px] text-cadet/50 leading-relaxed">
+                  <p className="font-sans text-[13px] text-cadet/78 leading-relaxed">
                     {item.body}
                   </p>
                 </div>
@@ -97,7 +97,7 @@ export function BookingConfirmation() {
         {/* Back to home */}
         <a
           href="/"
-          className="font-sans text-sm text-cadet/35 hover:text-cadet/60 transition-colors flex items-center gap-1.5"
+          className="font-sans text-sm text-cadet/65 hover:text-cadet/82 transition-colors flex items-center gap-1.5"
         >
           <svg width="12" height="12" viewBox="0 0 14 14" fill="none">
             <path

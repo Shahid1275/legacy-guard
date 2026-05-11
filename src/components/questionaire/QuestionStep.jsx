@@ -56,7 +56,7 @@ export function QuestionStep({
         </h2>
 
         <p
-          className="font-sans text-cadet/58 text-[15px] leading-relaxed mb-8 max-w-[480px]"
+          className="font-sans text-cadet/82 text-[15px] leading-relaxed mb-8 max-w-[480px]"
           style={{ animation: 'qs-fadeup 0.38s 0.06s cubic-bezier(0.22,1,0.36,1) both' }}
         >
           {question.sub}
@@ -93,7 +93,7 @@ export function QuestionStep({
             setCountdown(false);
             onBack();
           }}
-          className="flex items-center gap-1.5 font-sans text-sm text-cadet/35 hover:text-cadet/65 transition-colors duration-150"
+          className="flex items-center gap-1.5 font-sans text-sm text-cadet/65 hover:text-cadet/65 transition-colors duration-150"
         >
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
             <path
@@ -115,7 +115,7 @@ export function QuestionStep({
               className="flex items-center gap-2.5"
               style={{ animation: 'qs-fadeup 0.2s ease both' }}
             >
-              <span className="font-sans text-[12px] text-cadet/50 tracking-wide">
+              <span className="font-sans text-[12px] text-cadet/78 tracking-wide">
                 Moving on
               </span>
               <div

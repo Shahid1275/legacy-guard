@@ -32,7 +32,7 @@ export function SimpleWillPage() {
         {/* Header */}
         <div className="flex items-center gap-3 mb-8">
           <span className="divider" aria-hidden="true" />
-          <span className="label-eyebrow text-cadet/60">Your will</span>
+          <span className="label-eyebrow text-cadet/82">Your will</span>
         </div>
 
         <h1
@@ -87,7 +87,7 @@ export function SimpleWillPage() {
           </button>
         </div>
 
-        <p className="font-sans text-xs text-cadet/60 mt-5">
+        <p className="font-sans text-xs text-cadet/82 mt-5">
           You can always speak to an adviser at any point if your situation changes.
         </p>
       </div>

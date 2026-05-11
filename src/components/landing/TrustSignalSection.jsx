@@ -24,7 +24,7 @@ export function TrustSignalsSection() {
       <div className="container-brand">
         <div className="flex items-center gap-3 mb-8">
           <span className="divider" aria-hidden="true" />
-          <span className="label-eyebrow text-cadet/60">Why iTrust121</span>
+          <span className="label-eyebrow text-cadet/82">Why iTrust121</span>
         </div>
 
         <h2
@@ -49,7 +49,7 @@ export function TrustSignalsSection() {
               >
                 {s.label}
               </h3>
-              <p className="font-sans text-sm text-cadet/58 leading-relaxed">{s.body}</p>
+              <p className="font-sans text-sm text-cadet/82 leading-relaxed">{s.body}</p>
             </div>
           ))}
         </div>

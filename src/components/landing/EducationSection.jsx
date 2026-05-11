@@ -57,7 +57,7 @@ export function EducationSection() {
           <div>
             <div className="flex items-center gap-3 mb-8">
               <span className="divider" aria-hidden="true" />
-              <span className="label-eyebrow" style={{ color: 'rgba(157,180,192,.58)' }}>
+              <span className="label-eyebrow" style={{ color: 'rgba(157,180,192,.85)' }}>
                 What to consider
               </span>
             </div>
@@ -84,7 +84,7 @@ export function EducationSection() {
               >
                 <span
                   className="font-monument text-xs tracking-widest pt-0.5"
-                  style={{ color: 'rgba(157,180,192,0.35)' }}
+                  style={{ color: 'rgba(157,180,192,0.65)' }}
                   aria-hidden="true"
                 >
                   {p.num}
@@ -98,7 +98,7 @@ export function EducationSection() {
                   </h3>
                   <p
                     className="font-sans text-sm leading-relaxed"
-                    style={{ color: 'rgba(157,180,192,0.68)' }}
+                    style={{ color: 'rgba(157,180,192,0.88)' }}
                   >
                     {p.body}
                   </p>
@@ -125,7 +125,7 @@ export function EducationSection() {
               </p>
               <footer
                 className="font-sans text-xs tracking-widest uppercase"
-                style={{ color: 'rgba(157,180,192,0.45)' }}
+                style={{ color: 'rgba(157,180,192,0.75)' }}
               >
                 — iTrust121 Estate Planning Team
               </footer>
@@ -147,7 +147,7 @@ export function EducationSection() {
               </h3>
               <p
                 className="font-sans text-sm leading-relaxed mb-5"
-                style={{ color: 'rgba(157,180,192,0.60)' }}
+                style={{ color: 'rgba(157,180,192,0.88)' }}
               >
                 Our 3-minute assessment identifies what your situation requires — before
                 recommending anything.
@@ -163,8 +163,7 @@ export function EducationSection() {
               <div className="text-center mt-3">
                 <a
                   href="/book"
-                  className="font-sans text-cadet/45 text-xs hover:text-frosted transition-colors"
-                  style={{ color: 'rgba(157,180,192Start,0.45)' }}
+                  className="font-sans text-cadet/78 text-xs hover:text-frosted transition-colors"
                   data-track="edu-cta-adviser"
                 >
                   Speak to an Adviser

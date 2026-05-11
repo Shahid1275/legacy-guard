@@ -36,7 +36,7 @@ export function StepProgress({ currentStep, totalSteps, progress }) {
       </div>
 
       {/* Label */}
-      <p className="font-sans text-xs tracking-widest uppercase text-cadet/50">
+      <p className="font-sans text-xs tracking-widest uppercase text-cadet/78">
         Step {currentStep} of {totalSteps}
       </p>
 

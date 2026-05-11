@@ -195,12 +195,12 @@ export function CalendarEmbed({ calendlyUrl, onBooked }) {
           <line x1="8" y1="2" x2="8" y2="6" />
           <line x1="3" y1="10" x2="21" y2="10" />
         </svg>
-        <p className="font-sans text-cadet/55 text-sm mb-1">
+        <p className="font-sans text-cadet/80 text-sm mb-1">
           Booking calendar not yet configured.
         </p>
-        <p className="font-sans text-cadet/35 text-xs">
+        <p className="font-sans text-cadet/82 text-xs">
           Add{' '}
-          <code className="bg-cadet/10 px-1 rounded text-cadet/60">
+          <code className="bg-cadet/10 px-1 rounded text-cadet/82">
             VITE_CALENDLY_URL
           </code>{' '}
           to your .env file.
@@ -225,7 +225,7 @@ export function CalendarEmbed({ calendlyUrl, onBooked }) {
           </svg>
         </div>
         <p className="font-monument text-frosted text-base mb-2">Booking confirmed.</p>
-        <p className="font-sans text-cadet/55 text-sm">
+        <p className="font-sans text-cadet/80 text-sm">
           Redirecting you to the confirmation page…
         </p>
       </div>
@@ -240,14 +240,14 @@ export function CalendarEmbed({ calendlyUrl, onBooked }) {
         className="px-8 py-6 border-b border-cadet/10"
         style={{ background: 'rgba(157,180,192,0.04)' }}
       >
-        <p className="label-eyebrow text-cadet/50 mb-3">Your consultation</p>
+        <p className="label-eyebrow text-cadet/78 mb-3">Your consultation</p>
         <h3
           className="font-monument text-frosted text-base leading-snug mb-2"
           style={{ fontWeight: 400 }}
         >
           Select a date and time that works for you.
         </h3>
-        <p className="font-sans text-cadet/50 text-sm leading-relaxed">
+        <p className="font-sans text-cadet/78 text-sm leading-relaxed">
           A calendar will open where you can pick your preferred slot. The whole process
           takes under 2 minutes.
         </p>
@@ -255,7 +255,7 @@ export function CalendarEmbed({ calendlyUrl, onBooked }) {
 
       {/* What happens next */}
       <div className="px-8 py-6 border-b border-cadet/10">
-        <p className="label-eyebrow text-cadet/40 mb-5">What happens next</p>
+        <p className="label-eyebrow text-cadet/68 mb-5">What happens next</p>
         <div className="flex flex-col gap-4">
           {[
             {
@@ -269,10 +269,10 @@ export function CalendarEmbed({ calendlyUrl, onBooked }) {
             },
           ].map((item) => (
             <div key={item.step} className="flex items-start gap-4">
-              <span className="font-monument text-[11px] text-cadet/35 tracking-widest mt-0.5 min-w-[24px]">
+              <span className="font-monument text-[11px] text-cadet/82 tracking-widest mt-0.5 min-w-[24px]">
                 {item.step}
               </span>
-              <p className="font-sans text-sm text-frosted/65 leading-relaxed">
+              <p className="font-sans text-sm text-frosted/85 leading-relaxed">
                 {item.text}
               </p>
             </div>
@@ -313,7 +313,7 @@ export function CalendarEmbed({ calendlyUrl, onBooked }) {
           {!scriptReady && !error ? 'Loading…' : 'Choose a time'}
         </button>
 
-        <p className="font-sans text-xs text-cadet/35">
+        <p className="font-sans text-xs text-cadet/82">
           {error
             ? 'Could not load the calendar. Please refresh.'
             : 'Opens a booking calendar — takes under 2 minutes.'}
@@ -325,7 +325,7 @@ export function CalendarEmbed({ calendlyUrl, onBooked }) {
           <button
             type="button"
             onClick={() => window.location.reload()}
-            className="font-sans text-xs text-cadet/40 hover:text-cadet/65 transition-colors underline"
+            className="font-sans text-xs text-cadet/68 hover:text-cadet/65 transition-colors underline"
           >
             Refresh and try again
           </button>

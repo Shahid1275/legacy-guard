@@ -37,7 +37,7 @@ export function TriggerMomentPage() {
     if (typeof window !== 'undefined' && window.dataLayer) {
       window.dataLayer.push({ event: 'cta_click_will', page: 'trigger_moment' });
     }
-    navigate('/will');
+    window.location.href = 'http://brk.crm-masters.com/';
   };
 
   return (
@@ -46,7 +46,7 @@ export function TriggerMomentPage() {
         {/* Eyebrow */}
         <div className="flex items-center gap-3 mb-8">
           <span className="block w-8 h-px bg-cadet/40" aria-hidden="true" />
-          <span className="font-sans text-xs tracking-widest uppercase text-cadet/55">
+          <span className="font-sans text-xs tracking-widest uppercase text-cadet/75">
             Your results
           </span>
         </div>
@@ -69,7 +69,7 @@ export function TriggerMomentPage() {
                   className="mt-[9px] w-[5px] h-[5px] min-w-[5px] rounded-full bg-cadet/50"
                   aria-hidden="true"
                 />
-                <span className="font-sans text-[14px] text-frosted/80 leading-relaxed">
+                <span className="font-sans text-[14px] text-frosted/92 leading-relaxed">
                   {flag}
                 </span>
               </li>
@@ -77,13 +77,13 @@ export function TriggerMomentPage() {
           </ul>
         )}
 
-        <p className="font-sans text-[14px] text-cadet/60 leading-relaxed mb-5">
+        <p className="font-sans text-[14px] text-cadet/80 leading-relaxed mb-5">
           Many people in a similar position find it helpful to have a short conversation
           before finalising their will — simply to make sure everything is structured correctly.
         </p>
 
         {/* Pre-CTA advisory line — client-specified, do not alter */}
-        <p className="font-sans text-[14px] text-cadet/60 leading-relaxed mb-8">
+        <p className="font-sans text-[14px] text-cadet/80 leading-relaxed mb-8">
           A short conversation can help you understand how these points may apply to your
           situation before finalising anything.
         </p>
@@ -101,12 +101,12 @@ export function TriggerMomentPage() {
           <button
             type="button"
             onClick={handleWillClick}
-            className="w-full py-4 px-6 font-sans text-[15px] text-cadet/70 border border-cadet/20 rounded-sm hover:border-cadet/40 hover:text-cadet active:scale-[0.99] transition-all duration-150"
+            className="w-full py-4 px-6 font-sans text-[15px] text-cadet/88 border border-cadet/20 rounded-sm hover:border-cadet/40 hover:text-cadet active:scale-[0.99] transition-all duration-150"
           >
             Continue with my will
           </button>
 
-          <p className="font-sans text-xs text-cadet/40 text-center mt-1">
+          <p className="font-sans text-xs text-cadet/65 text-center mt-1">
             No obligation — just a conversation.
           </p>
         </div>

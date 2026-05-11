@@ -54,7 +54,7 @@ export function Footer() {
 
             <p
               className="font-sans text-cadet text-sm leading-relaxed max-w-xs"
-              style={{ opacity: 0.68 }}
+              style={{ opacity: 0.85 }}
             >
               iTrust121 provides expert trust and estate planning services — simplified,
               explained and arranged for homeowners and families across the UK.
@@ -64,7 +64,7 @@ export function Footer() {
             <div className="flex flex-col gap-2.5">
               <a
                 href="tel:02045832632"
-                className="font-sans text-sm text-cadet/65 hover:text-cadet transition-colors flex items-center gap-2"
+                className="font-sans text-sm text-cadet/85 hover:text-cadet transition-colors flex items-center gap-2"
               >
                 <svg
                   width="12"
@@ -84,7 +84,7 @@ export function Footer() {
               {/* Directive 10 — email */}
               <a
                 href="mailto:info@itrust121.com"
-                className="font-sans text-sm text-cadet/65 hover:text-cadet transition-colors flex items-center gap-2"
+                className="font-sans text-sm text-cadet/85 hover:text-cadet transition-colors flex items-center gap-2"
               >
                 <svg
                   width="12"
@@ -107,7 +107,7 @@ export function Footer() {
                 href="https://www.itrust121.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-sans text-sm text-cadet/65 hover:text-cadet transition-colors flex items-center gap-2"
+                className="font-sans text-sm text-cadet/85 hover:text-cadet transition-colors flex items-center gap-2"
               >
                 <svg
                   width="12"
@@ -145,7 +145,7 @@ export function Footer() {
                 </p>
                 <p
                   className="font-sans text-cadet text-xs leading-snug"
-                  style={{ opacity: 0.6 }}
+                  style={{ opacity: 0.82 }}
                 >
                   Delivered by qualified professionals operating within English and Welsh
                   legal frameworks.
@@ -166,7 +166,7 @@ export function Footer() {
                     <a
                       href={link.href}
                       className="font-sans text-sm leading-snug hover:text-frosted transition-colors duration-200"
-                      style={{ color: 'rgba(157,180,192,0.62)' }}
+                      style={{ color: 'rgba(157,180,192,0.82)' }}
                     >
                       {link.label}
                     </a>
@@ -190,13 +190,13 @@ export function Footer() {
             <div>
               <p
                 className="font-sans text-xs font-semibold tracking-widest uppercase mb-2"
-                style={{ color: 'rgba(157,180,192,0.50)' }}
+                style={{ color: 'rgba(157,180,192,0.78)' }}
               >
                 Correspondence Address
               </p>
               <p
                 className="font-sans text-xs leading-relaxed"
-                style={{ color: 'rgba(157,180,192,0.40)' }}
+                style={{ color: 'rgba(157,180,192,0.68)' }}
               >
 
                 <br />
@@ -213,13 +213,13 @@ export function Footer() {
             <div>
               <p
                 className="font-sans text-xs font-semibold tracking-widest uppercase mb-2"
-                style={{ color: 'rgba(157,180,192,0.50)' }}
+                style={{ color: 'rgba(157,180,192,0.78)' }}
               >
                 Registered Office
               </p>
               <p
                 className="font-sans text-xs leading-relaxed"
-                style={{ color: 'rgba(157,180,192,0.40)' }}
+                style={{ color: 'rgba(157,180,192,0.68)' }}
               >
 
                 <br />
@@ -233,9 +233,9 @@ export function Footer() {
           {/* Directive 14 — legal notice */}
           <p
             className="font-sans text-xs leading-relaxed max-w-3xl mb-5"
-            style={{ color: 'rgba(157,180,192,0.45)' }}
+            style={{ color: 'rgba(157,180,192,0.72)' }}
           >
-            <strong style={{ color: 'rgba(157,180,192,0.62)', fontWeight: 500 }}>
+            <strong style={{ color: 'rgba(157,180,192,0.82)', fontWeight: 500 }}>
               Legal notice:{' '}
             </strong>
             All information provided on this website is for guidance only and does not
@@ -245,7 +245,7 @@ export function Footer() {
           </p>
 
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-            <p className="font-sans text-xs" style={{ color: 'rgba(157,180,192,0.35)' }}>
+            <p className="font-sans text-xs" style={{ color: 'rgba(157,180,192,0.65)' }}>
               &copy; {year} iTrust121 Limited. All rights reserved.
             </p>
             <div className="flex items-center gap-4">
@@ -257,7 +257,7 @@ export function Footer() {
                   <a
                     href={`/${label.toLowerCase()}`}
                     className="font-sans text-xs hover:text-cadet transition-colors"
-                    style={{ color: 'rgba(157,180,192,0.38)' }}
+                    style={{ color: 'rgba(157,180,192,0.65)' }}
                   >
                     {label}
                   </a>

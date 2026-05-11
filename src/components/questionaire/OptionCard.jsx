@@ -68,7 +68,7 @@ export function OptionCard({ option, isSelected, onSelect, index = 0, isMobileMo
           active:scale-[0.983]
           ${isSelected
             ? "border-cadet/50 text-frosted"
-            : "border-cadet/14 bg-cadet/[0.02] text-frosted/68 hover:border-cadet/32 hover:bg-cadet/[0.04] hover:text-frosted/88"
+            : "border-cadet/14 bg-cadet/[0.02] text-frosted/88 hover:border-cadet/32 hover:bg-cadet/[0.04] hover:text-frosted/88"
           }
         `}
       >
@@ -162,7 +162,7 @@ export function OptionCard({ option, isSelected, onSelect, index = 0, isMobileMo
             {option.label}
           </span>
           {option.hint && (
-            <span className="font-sans text-[12px]" style={{ color: "rgba(157,180,192,0.48)" }}>
+            <span className="font-sans text-[12px]" style={{ color: "rgba(157,180,192,0.75)" }}>
               {option.hint}
             </span>
           )}

@@ -14,7 +14,7 @@ export function FunnelLayout({ children }) {
         {/* Exit link — subtle, always available */}
         <a
           href="/"
-          className="font-sans text-xs text-cadet/35 hover:text-cadet/60 transition-colors"
+          className="font-sans text-xs text-cadet/65 hover:text-cadet/60 transition-colors"
         >
           Exit
         </a>

@@ -73,10 +73,10 @@ export function TestimonialsSection() {
           <div className="absolute top-20 left-8 hidden lg:block">
             <div className="flex items-center gap-3 mb-3">
               <span className="block w-5 h-px bg-cadet opacity-40" aria-hidden="true" />
-              <span className="label-eyebrow text-cadet/55">Real experiences</span>
+              <span className="label-eyebrow text-cadet/80">Real experiences</span>
             </div>
             <p
-              className="font-monument text-frosted/60 leading-snug"
+              className="font-monument text-frosted/82 leading-snug"
               style={{ fontSize: 'clamp(0.9rem, 1.4vw, 1.05rem)', fontWeight: 300 }}
             >
               What people realised
@@ -92,7 +92,7 @@ export function TestimonialsSection() {
           <div className="lg:hidden mb-10">
             <div className="flex items-center gap-3 mb-5">
               <span className="divider" aria-hidden="true" />
-              <span className="label-eyebrow text-cadet/60">Real experiences</span>
+              <span className="label-eyebrow text-cadet/82">Real experiences</span>
             </div>
             <h2
               id="testimonials-heading"
@@ -115,7 +115,7 @@ export function TestimonialsSection() {
             {TESTIMONIALS.map((t) => (
               <figure key={t.name} className="py-8 first:pt-0 last:pb-0">
                 <blockquote className="mb-5">
-                  <p className="font-sans text-[0.9rem] text-frosted/65 leading-[1.75] italic">
+                  <p className="font-sans text-[0.9rem] text-frosted/85 leading-[1.75] italic">
                     &ldquo;{t.quote}&rdquo;
                   </p>
                 </blockquote>
@@ -134,7 +134,7 @@ export function TestimonialsSection() {
                     <p className="font-sans text-sm text-frosted/82 font-medium">
                       {t.name}
                     </p>
-                    <p className="font-sans text-xs text-cadet/42 mt-0.5">{t.detail}</p>
+                    <p className="font-sans text-xs text-cadet/70 mt-0.5">{t.detail}</p>
                   </div>
                 </figcaption>
               </figure>

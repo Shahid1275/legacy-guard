@@ -28,12 +28,12 @@ export function BookingPage() {
         <div className="mb-8">
           <div className="flex items-center gap-3 mb-5">
             <span className="block w-8 h-px bg-cadet/40" aria-hidden="true" />
-            <span className="label-eyebrow text-cadet/55">Book your consultation</span>
+            <span className="label-eyebrow text-cadet/80">Book your consultation</span>
           </div>
           <h1 className="font-monument text-frosted text-[1.5rem] sm:text-[1.9rem] leading-[1.2] mb-3">
             Choose a time that works for you.
           </h1>
-          <div className="font-sans text-cadet/58 text-[15px] leading-relaxed max-w-130">
+          <div className="font-sans text-cadet/82 text-[15px] leading-relaxed max-w-130">
             <p className="mb-2">
               No obligation — this is simply a conversation to understand your situation.
             </p>
@@ -45,7 +45,7 @@ export function BookingPage() {
 
         {/* Format choice */}
         <div className="mb-8">
-          <p className="label-eyebrow text-cadet/45 mb-4">
+          <p className="label-eyebrow text-cadet/72 mb-4">
             How would you prefer to speak?
           </p>
 
@@ -61,12 +61,12 @@ export function BookingPage() {
                   ${
                     format === opt.value
                       ? 'border-cadet/55 bg-cadet/8 text-frosted'
-                      : 'border-cadet/15 text-frosted/50 hover:border-cadet/35 hover:bg-cadet/4'
+                      : 'border-cadet/15 text-frosted/78 hover:border-cadet/35 hover:bg-cadet/4'
                   }
                 `}
               >
                 <span
-                  className={`transition-colors ${format === opt.value ? 'text-cadet' : 'text-cadet/35'}`}
+                  className={`transition-colors ${format === opt.value ? 'text-cadet' : 'text-cadet/65'}`}
                 >
                   {opt.icon}
                 </span>
@@ -74,7 +74,7 @@ export function BookingPage() {
                   <span className="font-sans text-[14px] font-medium block leading-snug">
                     {opt.label}
                   </span>
-                  <span className="font-sans text-[12px] text-cadet/45 mt-0.5 block">
+                  <span className="font-sans text-[12px] text-cadet/72 mt-0.5 block">
                     {opt.hint}
                   </span>
                 </span>
@@ -98,7 +98,7 @@ export function BookingPage() {
           ].map((line) => (
             <p
               key={line}
-              className="font-sans text-[13px] text-cadet/38 flex items-start gap-2.5"
+              className="font-sans text-[13px] text-cadet/68 flex items-start gap-2.5"
             >
               <span
                 className="mt-[6px] w-1.5 h-1.5 min-w-[6px] rounded-full bg-cadet/22 flex-shrink-0"
@@ -113,7 +113,7 @@ export function BookingPage() {
         <button
           type="button"
           onClick={() => navigate(-1)}
-          className="mt-10 font-sans text-xs text-cadet/28 hover:text-cadet/55 transition-colors flex items-center gap-1.5"
+          className="mt-10 font-sans text-xs text-cadet/58 hover:text-cadet/80 transition-colors flex items-center gap-1.5"
         >
           <svg width="12" height="12" viewBox="0 0 14 14" fill="none">
             <path

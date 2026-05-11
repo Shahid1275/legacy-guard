@@ -80,7 +80,7 @@ function TriggerCard({ idx, icon, headline, body }) {
       {/* Index */}
       <span
         className="absolute top-5 right-5 font-monument text-xs tracking-widest"
-        style={{ color: "rgba(157,180,192,.3)" }}
+        style={{ color: "rgba(157,180,192,.62)" }}
         aria-hidden="true"
       >
         {idx}

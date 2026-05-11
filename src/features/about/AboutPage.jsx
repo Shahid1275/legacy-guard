@@ -71,18 +71,18 @@ export function AboutPage() {
         <div className="container-brand relative z-10 max-w-[860px]">
           <div className="flex items-center gap-3 mb-6">
             <span className="block w-8 h-px bg-cadet opacity-40" aria-hidden="true" />
-            <span className="label-eyebrow text-cadet/58">About iTrust121</span>
+            <span className="label-eyebrow text-cadet/82">About iTrust121</span>
           </div>
           <h1 className="font-monument text-frosted leading-[1.08] tracking-[-0.02em] mb-6 text-[clamp(2rem,4.5vw,3.8rem)]">
             Simplified, explained
             <br />
             <span className="text-cadet">and arranged.</span>
           </h1>
-          <p className="font-sans text-frosted/55 text-[1rem] leading-[1.8] max-w-[600px] mb-6">
+          <p className="font-sans text-frosted/80 text-[1rem] leading-[1.8] max-w-[600px] mb-6">
             For too long, estate planning has felt out of reach — wrapped in jargon, high
             fees, and vague promises. iTrust121 was built to change that.
           </p>
-          <p className="font-monument font-light text-frosted/38 text-[0.9rem] leading-[1.7] max-w-[520px] border-l-2 border-cadet/18 pl-5">
+          <p className="font-monument font-light text-frosted/68 text-[0.9rem] leading-[1.7] max-w-[520px] border-l-2 border-cadet/18 pl-5">
             For trusts you understand and protection you deserve.
           </p>
         </div>
@@ -97,7 +97,7 @@ export function AboutPage() {
                 <span className="font-monument text-cadet text-[1.6rem] leading-none">
                   {f.value}
                 </span>
-                <span className="font-sans text-cadet/48 text-xs leading-snug">
+                <span className="font-sans text-cadet/75 text-xs leading-snug">
                   {f.label}
                 </span>
               </div>
@@ -114,7 +114,7 @@ export function AboutPage() {
             <div className="lg:flex-1 mb-12 lg:mb-0">
               <div className="flex items-center gap-3 mb-7">
                 <span className="divider" aria-hidden="true" />
-                <span className="label-eyebrow text-cadet/58">Who we are</span>
+                <span className="label-eyebrow text-cadet/82">Who we are</span>
               </div>
               <h2
                 className="font-monument text-frosted mb-6"
@@ -124,19 +124,19 @@ export function AboutPage() {
                 <br />
                 <span className="text-cadet">every family, every stage.</span>
               </h2>
-              <p className="font-sans text-cadet/65 text-[0.93rem] leading-[1.8] mb-5 max-w-[520px]">
+              <p className="font-sans text-cadet/85 text-[0.93rem] leading-[1.8] mb-5 max-w-[520px]">
                 At iTrust121, we believe estate planning should not be complicated. We
                 have built a smarter, simpler way to help everyone get the trust they
                 deserve and the protection they need.
               </p>
-              <p className="font-sans text-cadet/55 text-[0.9rem] leading-[1.8] mb-5 max-w-[520px]">
+              <p className="font-sans text-cadet/80 text-[0.9rem] leading-[1.8] mb-5 max-w-[520px]">
                 Our aim is to transform how people look at trusts and estate planning —
                 creating a system that is innovative, adaptable, and accessible. We
                 believe that by making estate planning more flexible and clear, we can
                 empower our clients to focus on what truly matters: their family, their
                 future, and their peace of mind.
               </p>
-              <p className="font-sans text-cadet/55 text-[0.9rem] leading-[1.8] max-w-[520px]">
+              <p className="font-sans text-cadet/80 text-[0.9rem] leading-[1.8] max-w-[520px]">
                 For too long, discretionary trusts have felt out of reach. We are changing
                 that — through plain-English advice, modern tools, and a fully guided
                 process that puts you in control.
@@ -151,7 +151,7 @@ export function AboutPage() {
                   className="flex items-start gap-5 py-7 border-b border-cadet/8"
                   style={{ paddingTop: i === 0 ? 0 : undefined }}
                 >
-                  <span className="font-monument text-[0.6rem] tracking-widest text-cadet/30 mt-1 flex-shrink-0">
+                  <span className="font-monument text-[0.6rem] tracking-widest text-cadet/82 mt-1 flex-shrink-0">
                     {v.num}
                   </span>
                   <div>
@@ -161,7 +161,7 @@ export function AboutPage() {
                     >
                       {v.title}
                     </h3>
-                    <p className="font-sans text-cadet/58 text-sm leading-[1.7]">
+                    <p className="font-sans text-cadet/82 text-sm leading-[1.7]">
                       {v.body}
                     </p>
                   </div>
@@ -177,7 +177,7 @@ export function AboutPage() {
         <div className="container-brand">
           <div className="flex items-center gap-3 mb-7">
             <span className="divider" aria-hidden="true" />
-            <span className="label-eyebrow text-cadet/58">Our services</span>
+            <span className="label-eyebrow text-cadet/82">Our services</span>
           </div>
           <h2
             className="font-monument text-frosted mb-14"
@@ -192,14 +192,14 @@ export function AboutPage() {
                 className="flex flex-col justify-between rounded-sm border border-cadet/10 p-7 bg-night/40"
               >
                 <div>
-                  <span className="label-eyebrow text-cadet/48 mb-4 block">{s.tag}</span>
+                  <span className="label-eyebrow text-cadet/75 mb-4 block">{s.tag}</span>
                   <h3
                     className="font-monument text-frosted mb-3 leading-snug"
                     style={{ fontSize: '1rem', fontWeight: 400 }}
                   >
                     {s.title}
                   </h3>
-                  <p className="font-sans text-cadet/58 text-sm leading-[1.75] mb-8">
+                  <p className="font-sans text-cadet/82 text-sm leading-[1.75] mb-8">
                     {s.body}
                   </p>
                 </div>
@@ -221,7 +221,7 @@ export function AboutPage() {
           <figure>
             <blockquote className="mb-8">
               <p
-                className="font-monument text-frosted/72 leading-[1.65]"
+                className="font-monument text-frosted/88 leading-[1.65]"
                 style={{ fontSize: 'clamp(1rem,2vw,1.3rem)', fontWeight: 300 }}
               >
                 &ldquo;With another child on the way I knew I needed a trust but I didn't
@@ -242,7 +242,7 @@ export function AboutPage() {
               </div>
               <div>
                 <p className="font-sans text-sm text-frosted/80 font-medium">Steve, 38</p>
-                <p className="font-sans text-xs text-cadet/42 mt-0.5">iTrust121 client</p>
+                <p className="font-sans text-xs text-cadet/70 mt-0.5">iTrust121 client</p>
               </div>
             </figcaption>
           </figure>
@@ -256,7 +256,7 @@ export function AboutPage() {
             <div className="lg:flex-1 mb-10 lg:mb-0">
               <div className="flex items-center gap-3 mb-7">
                 <span className="divider" aria-hidden="true" />
-                <span className="label-eyebrow text-cadet/58">Company information</span>
+                <span className="label-eyebrow text-cadet/82">Company information</span>
               </div>
               <h2
                 className="font-monument text-frosted mb-5"
@@ -264,16 +264,16 @@ export function AboutPage() {
               >
                 iTrust121 Limited
               </h2>
-              <p className="font-sans text-cadet/55 text-sm leading-[1.8] mb-1">
+              <p className="font-sans text-cadet/80 text-sm leading-[1.8] mb-1">
                 Registered in England & Wales
               </p>
-              <p className="font-sans text-cadet/55 text-sm leading-[1.8] mb-6">
+              <p className="font-sans text-cadet/80 text-sm leading-[1.8] mb-6">
                 Company No: 17061988
               </p>
               <div className="flex flex-col gap-2.5">
                 <a
                   href="tel:02045832632"
-                  className="font-sans text-sm text-cadet/65 hover:text-cadet transition-colors flex items-center gap-2.5"
+                  className="font-sans text-sm text-cadet/85 hover:text-cadet transition-colors flex items-center gap-2.5"
                 >
                   <svg
                     width="13"
@@ -292,7 +292,7 @@ export function AboutPage() {
                 </a>
                 <a
                   href="mailto:info@itrust121.com"
-                  className="font-sans text-sm text-cadet/65 hover:text-cadet transition-colors flex items-center gap-2.5"
+                  className="font-sans text-sm text-cadet/85 hover:text-cadet transition-colors flex items-center gap-2.5"
                 >
                   <svg
                     width="13"
@@ -315,8 +315,8 @@ export function AboutPage() {
 
             <div className="flex flex-col sm:flex-row gap-10 lg:gap-16">
               <div>
-                <p className="label-eyebrow text-cadet/40 mb-4">Registered Office</p>
-                <p className="font-sans text-cadet/58 text-sm leading-[1.9]">
+                <p className="label-eyebrow text-cadet/68 mb-4">Registered Office</p>
+                <p className="font-sans text-cadet/82 text-sm leading-[1.9]">
                   Tower Court
                   <br />
                   Oakdale Road
@@ -325,8 +325,8 @@ export function AboutPage() {
                 </p>
               </div>
               <div>
-                <p className="label-eyebrow text-cadet/40 mb-4">Correspondence</p>
-                <p className="font-sans text-cadet/58 text-sm leading-[1.9]">
+                <p className="label-eyebrow text-cadet/68 mb-4">Correspondence</p>
+                <p className="font-sans text-cadet/82 text-sm leading-[1.9]">
                   85 Great Portland Street
                   <br />
                   First Floor
@@ -344,7 +344,7 @@ export function AboutPage() {
         <div className="container-brand max-w-[600px]">
           <div className="flex items-center gap-3 mb-7">
             <span className="divider" aria-hidden="true" />
-            <span className="label-eyebrow text-cadet/58">Get started</span>
+            <span className="label-eyebrow text-cadet/82">Get started</span>
           </div>
           <h2
             className="font-monument text-frosted mb-5"
@@ -354,7 +354,7 @@ export function AboutPage() {
             <br />
             <span className="text-cadet">what your situation requires?</span>
           </h2>
-          <p className="font-sans text-cadet/58 text-[0.93rem] leading-relaxed mb-10 max-w-[460px]">
+          <p className="font-sans text-cadet/82 text-[0.93rem] leading-relaxed mb-10 max-w-[460px]">
             Our 3-minute assessment gives you clarity on your estate planning needs before
             recommending anything. No obligation to proceed.
           </p>
@@ -368,7 +368,7 @@ export function AboutPage() {
             </a>
             <a
               href="/book"
-              className="font-sans text-sm text-cadet/55 hover:text-cadet transition-colors self-center"
+              className="font-sans text-sm text-cadet/80 hover:text-cadet transition-colors self-center"
               data-track="about-cta-adviser"
             >
               Speak to an Adviser

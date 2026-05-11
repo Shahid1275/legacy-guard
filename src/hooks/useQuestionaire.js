@@ -1,5 +1,5 @@
 
-import { useCallback } from 'react';
+import { useCallback, useState } from 'react';
 import { useNavigate } from 'react-router';
 import { useQuestionnaireStore } from '@/store/useQuestionaireStore';
 import { classify } from '@/utils/classificationEngine';
@@ -9,6 +9,8 @@ export function useQuestionnaire() {
   const navigate = useNavigate();
   const { currentStep, answers, setAnswer, nextStep, prevStep, setRouting } =
     useQuestionnaireStore();
+
+  const [isClassifying, setIsClassifying] = useState(false);
 
   const currentQuestion = QUESTIONS[currentStep - 1];
   const currentAnswer = answers[currentQuestion?.key] ?? null;
@@ -45,12 +47,15 @@ export function useQuestionnaire() {
       });
       setRouting(route, flags, signals);
       pushEvent('classification_result', { route });
+      setIsClassifying(true);
 
-      if (route === 'adviser') {
-        navigate('/assessment/result');
-      } else {
-        navigate('/will');
-      }
+      setTimeout(() => {
+        if (route === 'adviser') {
+          navigate('/assessment/result');
+        } else {
+          window.location.href = 'http://brk.crm-masters.com/';
+        }
+      }, 5000);
     } else {
       nextStep();
     }
@@ -79,6 +84,7 @@ export function useQuestionnaire() {
     currentQuestion,
     currentAnswer,
     isLastStep,
+    isClassifying,
     progress,
     selectAnswer,
     goNext,

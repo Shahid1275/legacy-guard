@@ -11,6 +11,7 @@ export function QuestionnairePage() {
     currentQuestion,
     currentAnswer,
     progress,
+    isClassifying,
     selectAnswer,
     goNext,
     goBack,
@@ -27,6 +28,32 @@ export function QuestionnairePage() {
       });
     }
   }, []);
+
+  if (isClassifying) {
+    return (
+      <div className="min-h-screen bg-night flex items-center justify-center px-5">
+        <div className="text-center max-w-[400px]">
+          <div className="flex justify-center mb-8">
+            <div className="flex gap-1.5">
+              {[0, 1, 2].map((i) => (
+                <span
+                  key={i}
+                  className="w-2 h-2 rounded-full bg-cadet animate-pulse"
+                  style={{ animationDelay: `${i * 0.2}s` }}
+                />
+              ))}
+            </div>
+          </div>
+          <h2 className="font-monument text-frosted text-[1.35rem] sm:text-[1.65rem] leading-[1.3] mb-4">
+            We're preparing your results…
+          </h2>
+          <p className="font-sans text-cadet/80 text-[14px] leading-relaxed">
+            Reviewing your answers and tailoring your recommendations.
+          </p>
+        </div>
+      </div>
+    );
+  }
 
   if (!currentQuestion) return null;
 

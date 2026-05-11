@@ -6,7 +6,7 @@ export function CtaSection() {
         <div className="max-w-[600px]">
           <div className="flex items-center gap-3 mb-8">
             <span className="divider" aria-hidden="true" />
-            <span className="label-eyebrow text-cadet/60">Get started</span>
+            <span className="label-eyebrow text-cadet/82">Get started</span>
           </div>
 
           <h2
@@ -19,7 +19,7 @@ export function CtaSection() {
             <span className="text-cadet">what your situation requires.</span>
           </h2>
 
-          <p className="font-sans text-cadet/58 text-[15px] leading-relaxed mb-10 max-w-[460px]">
+          <p className="font-sans text-cadet/82 text-[15px] leading-relaxed mb-10 max-w-[460px]">
             Our 3-minute assessment gives you clarity before you commit to anything. No
             personal details required to begin.
           </p>
@@ -57,7 +57,7 @@ export function CtaSection() {
             >
               <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11.5 19.79 19.79 0 01.01 2.88 2 2 0 012 .7h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.72a16 16 0 006.29 6.29l1.28-1.29a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
             </svg>
-            <p className="font-sans text-cadet/50 text-sm">
+            <p className="font-sans text-cadet/78 text-sm">
               Prefer to speak directly?{' '}
               <a
                 href="tel:02045832632"

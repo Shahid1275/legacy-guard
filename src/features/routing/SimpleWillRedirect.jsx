@@ -54,7 +54,7 @@ export function SimpleWillRedirect() {
         <button
           type="button"
           onClick={() => { reset(); navigate("/assessment"); }}
-          className="mt-10 font-sans text-xs text-cadet/55 hover:text-cadet/75 transition-colors"
+          className="mt-10 font-sans text-xs text-cadet/80 hover:text-cadet/75 transition-colors"
         >
           ← Start again
         </button>

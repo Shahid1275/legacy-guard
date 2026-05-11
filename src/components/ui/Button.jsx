@@ -4,7 +4,7 @@ import { clsx } from "clsx";
 const VARIANTS = {
   primary: "bg-cadet text-night border border-cadet hover:bg-cadet/85 hover:border-cadet/85",
   ghost:   "bg-transparent text-cadet border border-cadet/35 hover:border-cadet hover:bg-cadet/6",
-  text:    "bg-transparent text-cadet/60 border-none hover:text-cadet px-0 py-0",
+  text:    "bg-transparent text-cadet/82 border-none hover:text-cadet px-0 py-0",
 };
 
 const SIZES = {

@@ -8,7 +8,7 @@ export function LegalPageLayout({ title, subtitle, effectiveDate, children }) {
         {/* Back link */}
         <a
           href="/"
-          className="inline-flex items-center gap-2 font-sans text-xs text-cadet/38 hover:text-cadet/65 transition-colors mb-12"
+          className="inline-flex items-center gap-2 font-sans text-xs text-cadet/68 hover:text-cadet/65 transition-colors mb-12"
         >
           <svg width="12" height="12" viewBox="0 0 14 14" fill="none">
             <path
@@ -26,16 +26,16 @@ export function LegalPageLayout({ title, subtitle, effectiveDate, children }) {
         <div className="mb-12 pb-10 border-b border-cadet/10">
           <div className="flex items-center gap-3 mb-5">
             <span className="block w-8 h-px bg-cadet/40" aria-hidden="true" />
-            <span className="label-eyebrow text-cadet/55">Legal</span>
+            <span className="label-eyebrow text-cadet/80">Legal</span>
           </div>
           <h1 className="font-monument text-frosted leading-[1.1] mb-4 text-[clamp(1.6rem,3vw,2.4rem)]">
             {title}
           </h1>
           {subtitle && (
-            <p className="font-sans text-cadet/55 text-sm leading-relaxed">{subtitle}</p>
+            <p className="font-sans text-cadet/80 text-sm leading-relaxed">{subtitle}</p>
           )}
           {effectiveDate && (
-            <p className="font-sans text-cadet/38 text-xs mt-3">
+            <p className="font-sans text-cadet/68 text-xs mt-3">
               Effective date: {effectiveDate}
             </p>
           )}
@@ -46,7 +46,7 @@ export function LegalPageLayout({ title, subtitle, effectiveDate, children }) {
 
         {/* Footer note */}
         <div className="mt-16 pt-8 border-t border-cadet/10">
-          <p className="font-sans text-cadet/38 text-xs leading-relaxed">
+          <p className="font-sans text-cadet/68 text-xs leading-relaxed">
             iTrust121 Limited — Registered in England & Wales — Company No: 17061988
             <br />
             Registered Office: Tower Court, Oakdale Road, York, YO30 4XL
@@ -69,7 +69,7 @@ export function LegalPageLayout({ title, subtitle, effectiveDate, children }) {
         .legal-content p {
           font-family: var(--font-sans, sans-serif);
           font-size: 0.9rem;
-          color: rgba(157,180,192,0.72);
+          color: rgba(157,180,192,0.88);
           line-height: 1.8;
           margin-bottom: 1rem;
         }
@@ -80,13 +80,13 @@ export function LegalPageLayout({ title, subtitle, effectiveDate, children }) {
         .legal-content ul li {
           font-family: var(--font-sans, sans-serif);
           font-size: 0.9rem;
-          color: rgba(157,180,192,0.70);
+          color: rgba(157,180,192,0.90);
           line-height: 1.75;
           margin-bottom: 0.4rem;
           list-style: disc;
         }
         .legal-content a {
-          color: rgba(157,180,192,0.85);
+          color: rgba(157,180,192,0.90);
           text-decoration: underline;
           text-underline-offset: 3px;
         }
