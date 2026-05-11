@@ -103,7 +103,7 @@ function TriggerCard({ idx, icon, headline, body }) {
         >
           {headline}
         </h3>
-        <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(54,62,68,.72)" }}>
+        <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(54,62,68,.88)" }}>
           {body}
         </p>
       </div>
@@ -139,7 +139,7 @@ export function ProblemSection() {
           >
             Most estates are more<br />complex than people realise.
           </h2>
-          <p className="font-sans text-base leading-relaxed" style={{ color: "rgba(54,62,68,.72)" }}>
+          <p className="font-sans text-base leading-relaxed" style={{ color: "rgba(54,62,68,.88)" }}>
             If any of the following apply to you, a standard online will may not be
             sufficient — and may leave gaps you&apos;re not aware of.
           </p>
@@ -157,7 +157,7 @@ export function ProblemSection() {
           className="mt-12 pt-8"
           style={{ borderTop: "1px solid var(--border-subtle)" }}
         >
-          <p className="font-sans text-sm leading-relaxed max-w-[560px]" style={{ color: "rgba(54,62,68,.5)" }}>
+          <p className="font-sans text-sm leading-relaxed max-w-[560px]" style={{ color: "rgba(54,62,68,.72)" }}>
             Our short assessment takes 3–4 minutes and helps us understand your situation
             before making any recommendations. No obligation. No sales pressure.
           </p>

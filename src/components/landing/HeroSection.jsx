@@ -62,18 +62,18 @@ export function HeroSection() {
             <span className="text-cadet">what you intend.</span>
           </h1>
 
-          <p className="font-sans text-cadet/70 text-[0.95rem] leading-relaxed mb-5 max-w-[480px]">
+          <p className="font-sans text-cadet/85 text-[0.95rem] leading-relaxed mb-5 max-w-[480px]">
             Most people only realise there are gaps when it's too late — this helps you
             check now.
           </p>
 
-          <p className="font-sans text-frosted/50 text-[0.9rem] leading-[1.75] mb-5 max-w-[440px]">
+          <p className="font-sans text-frosted/75 text-[0.9rem] leading-[1.75] mb-5 max-w-[440px]">
             Most people assume a standard will is enough. For many homeowners and
             families, it isn't. Our assessment helps you understand what your situation
             actually requires.
           </p>
 
-          <p className="font-monument font-light text-frosted/42 text-[0.84rem] leading-[1.65] mb-8 max-w-[400px] border-l-2 border-cadet/18 pl-4">
+          <p className="font-monument font-light text-frosted/65 text-[0.84rem] leading-[1.65] mb-8 max-w-[400px] border-l-2 border-cadet/18 pl-4">
             The decisions you make today will shape what your family receives — and how.
           </p>
 
@@ -93,7 +93,7 @@ export function HeroSection() {
             </a>
             <a
               href="/book"
-              className="font-sans text-cadet/65 text-sm tracking-wide hover:text-cadet transition-colors"
+              className="font-sans text-cadet/82 text-sm tracking-wide hover:text-cadet transition-colors"
               data-track="hero-cta-book"
             >
               Speak to an Adviser
@@ -127,7 +127,7 @@ export function HeroSection() {
                     strokeLinejoin="round"
                   />
                 </svg>
-                <span className="font-sans text-[0.7rem] tracking-wide text-cadet/62">
+                <span className="font-sans text-[0.7rem] tracking-wide text-cadet/80">
                   {t}
                 </span>
               </li>
@@ -192,13 +192,13 @@ function SenseCheckCard() {
           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cadet opacity-60" />
           <span className="relative inline-flex h-2 w-2 rounded-full bg-cadet" />
         </span>
-        <p className="font-sans text-cadet/62 text-[0.68rem] tracking-[0.13em] uppercase font-medium">
+        <p className="font-sans text-cadet/80 text-[0.68rem] tracking-[0.13em] uppercase font-medium">
           Before you begin, a quick sense check…
         </p>
       </div>
 
       <div className="px-5 pt-4 pb-1">
-        <p className="font-sans text-cadet/45 text-[0.79rem] leading-relaxed italic">
+        <p className="font-sans text-cadet/68 text-[0.79rem] leading-relaxed italic">
           In most cases, a standard will works. But if any of the following apply…
         </p>
       </div>
@@ -207,12 +207,12 @@ function SenseCheckCard() {
         {SENSE_CHECK_ITEMS.map((item, i) => (
           <li key={item} className="flex items-start gap-2.5">
             <span
-              className="font-monument text-[0.58rem] tracking-widest flex-shrink-0 mt-0.5 text-cadet/32"
+              className="font-monument text-[0.58rem] tracking-widest flex-shrink-0 mt-0.5 text-cadet/55"
               aria-hidden="true"
             >
               0{i + 1}
             </span>
-            <span className="font-sans text-frosted/75 text-[0.82rem] leading-[1.45]">
+            <span className="font-sans text-frosted/92 text-[0.82rem] leading-[1.45]">
               {item}
             </span>
           </li>
@@ -220,7 +220,7 @@ function SenseCheckCard() {
       </ul>
 
       <div className="px-5 py-4 border-t border-cadet/[0.08]">
-        <p className="font-sans text-cadet/50 text-[0.79rem] leading-[1.6] italic">
+        <p className="font-sans text-cadet/72 text-[0.79rem] leading-[1.6] italic">
           If any of these apply, it's worth understanding your situation properly before
           proceeding.
         </p>

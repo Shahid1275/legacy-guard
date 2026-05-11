@@ -44,14 +44,14 @@ export function SimpleWillPage() {
           <span className="text-cadet">for your situation.</span>
         </h1>
 
-        <p className="font-sans text-cadet/65 text-[15px] leading-relaxed mb-12 max-w-[500px]">
+        <p className="font-sans text-cadet/82 text-[15px] leading-relaxed mb-12 max-w-[500px]">
           Based on your answers, you can proceed directly. Your will is legally valid
           across England and Wales once signed and witnessed correctly.
         </p>
 
         {/* What's included */}
         <div className="border border-cadet/12 rounded-sm p-6 bg-cadet/3 mb-10">
-          <p className="font-sans text-xs tracking-widest uppercase text-cadet/45 mb-5">
+          <p className="font-sans text-xs tracking-widest uppercase text-cadet/70 mb-5">
             What your will can include
           </p>
           <ul className="flex flex-col gap-3">
@@ -61,7 +61,7 @@ export function SimpleWillPage() {
                   className="mt-[7px] w-[5px] h-[5px] min-w-[5px] rounded-full bg-cadet/50"
                   aria-hidden="true"
                 />
-                <span className="font-sans text-[14px] text-frosted/75 leading-relaxed">
+                <span className="font-sans text-[14px] text-frosted/90 leading-relaxed">
                   {item}
                 </span>
               </li>
@@ -81,13 +81,13 @@ export function SimpleWillPage() {
           <button
             type="button"
             onClick={() => navigate(ROUTES.BOOK)}
-            className="w-full py-4 font-sans text-[15px] text-cadet/65 border border-cadet/18 rounded-sm hover:border-cadet/40 hover:text-cadet transition-colors"
+            className="w-full py-4 font-sans text-[15px] text-cadet/82 border border-cadet/18 rounded-sm hover:border-cadet/40 hover:text-cadet transition-colors"
           >
             Speak to an adviser first
           </button>
         </div>
 
-        <p className="font-sans text-xs text-cadet/35 mt-5">
+        <p className="font-sans text-xs text-cadet/60 mt-5">
           You can always speak to an adviser at any point if your situation changes.
         </p>
       </div>
