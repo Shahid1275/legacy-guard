@@ -1,19 +1,11 @@
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { CalendarEmbed } from '@/components/booking/CalenderEmbed';
-import { useBooking } from '@/hooks/useBookings';
-import { useQuestionnaireStore } from '@/store/useQuestionaireStore';
-import { buildCalendlyUrl } from '@/utils/buildCalendlyUrl';
 import FORMAT_OPTIONS from '@/components/booking/FormatOption';
 
 export function BookingPage() {
   const navigate = useNavigate();
-  const { triggerFlags } = useQuestionnaireStore();
-  const { handleBooked } = useBooking();
   const [format, setFormat] = useState('phone');
-
-  const baseUrl = import.meta.env.VITE_CALENDLY_URL || '';
-  const calendlyUrl = buildCalendlyUrl(baseUrl);
 
   useEffect(() => {
     if (typeof window !== 'undefined' && Array.isArray(window.dataLayer)) {
@@ -83,11 +75,8 @@ export function BookingPage() {
           </div>
         </div>
 
-        {/* Calendly embed */}
-        <CalendarEmbed
-          calendlyUrl={calendlyUrl}
-          onBooked={(payload) => handleBooked(format, payload)}
-        />
+        {/* Booking embed */}
+        <CalendarEmbed />
 
         {/* Reassurance */}
         <div className="mt-8 pt-8 border-t border-cadet/10 flex flex-col gap-3">
