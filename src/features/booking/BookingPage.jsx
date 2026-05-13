@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { CalendarEmbed } from '@/components/booking/CalenderEmbed';
 import { PhoneCallForm } from '@/components/booking/PhoneCallForm';
 import FORMAT_OPTIONS from '@/components/booking/FormatOption';
-
+// add phone call form and calendar embed components, and format options
 export function BookingPage() {
   const navigate = useNavigate();
   const [format, setFormat] = useState('phone');
