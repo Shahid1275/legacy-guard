@@ -12,9 +12,6 @@ dist
 dist-ssr
 *.local
 #adding .envs
-.env
-.env.*
-.env.local
 .env.*.local
 *.log
 .DS_Store
@@ -30,9 +27,9 @@ dist-ssr
 *.sw?
 node_modules
 dist
-.env.local
 .env.*.local
 *.log
 .DS_Store
 .vercel
 .env*.local
+config.bat
