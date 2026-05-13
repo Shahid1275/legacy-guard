@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { CalendarEmbed } from '@/components/booking/CalenderEmbed';
+import { PhoneCallForm } from '@/components/booking/PhoneCallForm';
 import FORMAT_OPTIONS from '@/components/booking/FormatOption';
 
 export function BookingPage() {
@@ -75,8 +76,8 @@ export function BookingPage() {
           </div>
         </div>
 
-        {/* Booking embed */}
-        <CalendarEmbed />
+        {/* Booking embed / Phone form */}
+        {format === 'phone' ? <PhoneCallForm /> : <CalendarEmbed />}
 
         {/* Reassurance */}
         <div className="mt-8 pt-8 border-t border-cadet/10 flex flex-col gap-3">
