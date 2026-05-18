@@ -126,30 +126,51 @@ function localApiPlugin() {
 
 // ─── Open-after-build plugin ──────────────────────────────────────────────────
 // Starts `vite preview` and opens the browser once `vite build` finishes.
-// Only active when VITE_OPEN_AFTER_BUILD=true  OR  you run:
-//   vite build && vite preview --open
-function openAfterBuildPlugin({ port = 4173, open = true } = {}) {
+// Automatically disabled in CI / Vercel environments.
+function openAfterBuildPlugin({ port = 4173 } = {}) {
   return {
     name: 'open-after-build',
-    // closeBundle fires after the output files are written
     closeBundle() {
       // Skip in dev / SSR modes
       if (process.env.NODE_ENV !== 'production') return;
 
+      // Skip in CI environments (Vercel, GitHub Actions, etc.)
+      const isCI =
+        process.env.CI ||
+        process.env.VERCEL ||
+        process.env.GITHUB_ACTIONS ||
+        process.env.NETLIFY;
+
+      if (isCI) {
+        console.log('\n✅ Build complete (CI environment — skipping preview open)\n');
+        return;
+      }
+
       console.log('\n✅ Build complete — starting preview server…\n');
 
-      const openFlag = open ? '--open' : '';
-      const cmd = `npx vite preview --port ${port} ${openFlag}`.trim();
+      // Determine the open command for the current OS
+      const platform = process.platform;
+      const openCmd =
+        platform === 'win32' ? 'start' :
+        platform === 'darwin' ? 'open' :
+        'xdg-open'; // Linux — only works in desktop environments
 
-      // Spawn detached so the preview keeps running after the build process exits
-      const child = exec(cmd, { cwd: __dirname });
+      const url = `http://localhost:${port}`;
 
-      child.stdout?.on('data', (d) => process.stdout.write(d));
-      child.stderr?.on('data', (d) => process.stderr.write(d));
+      // Start vite preview
+      const preview = exec(`npx vite preview --port ${port}`, { cwd: __dirname });
+      preview.stdout?.on('data', (d) => process.stdout.write(d));
+      preview.stderr?.on('data', (d) => process.stderr.write(d));
 
-      child.on('error', (err) =>
-        console.error('[open-after-build] Failed to start preview:', err.message)
-      );
+      // Open browser after a short delay to let the server start
+      setTimeout(() => {
+        const browser = exec(`${openCmd} ${url}`);
+        browser.on('error', (err) => {
+          // Silently ignore — browser open is best-effort
+          console.warn(`[open-after-build] Could not open browser: ${err.message}`);
+          console.log(`[open-after-build] Preview running at: ${url}`);
+        });
+      }, 1500);
     },
   };
 }
