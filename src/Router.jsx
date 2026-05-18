@@ -53,6 +53,10 @@ const AboutPage = React.lazy(() =>
   import('@/features/index').then((module) => ({ default: module.AboutPage })),
 );
 
+const ThankYouPage = React.lazy(() =>
+  import('@/features/index').then((module) => ({ default: module.ThankYouPage })),
+);
+
 const PageLoader = () => (
   <div className="flex items-center justify-center h-screen">
     <p>Loading...</p>
@@ -79,6 +83,7 @@ export function AppRouter() {
           <Route path="/privacy" element={<PrivacyPage />} />
           <Route path="/cookies" element={<CookiesPage />} />
           <Route path="/complaints" element={<ComplaintsPage />} />
+          <Route path="/thankyou" element={<ThankYouPage />} />
 
           {/* ── 404 fallback ── */}
           <Route path="*" element={<LandingPage />} />

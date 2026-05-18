@@ -9,3 +9,4 @@ export { default as PrivacyPage } from './legal/PrivacyPage';
 export { default as CookiesPage } from './legal/CookiesPage';
 export { default as ComplaintsPage } from './legal/ComplaintsPage';
 export { default as AboutPage} from './about/AboutPage'
+export { default as ThankYouPage } from './thankyou/ThankYouPage'
