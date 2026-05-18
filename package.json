@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "dev:vercel": "npx vercel dev",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "dev:vercel": "node init && npx vercel dev",
+    "build": "node init && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
